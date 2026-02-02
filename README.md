@@ -1,4 +1,4 @@
-# Sample Repo for NexusMap
+# Sample Repo
 
 Minimal repo used by [QUICKSTART.md](../../docs/QUICKSTART.md) to test the ingestor and pipeline.
 
